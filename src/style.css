@@ -1,5 +1,7 @@
+/* White text on every palette color but yellow, and dark text on yellow, meets WCAG AA contrast (4.5:1). */
 .md-tag {
   --md-tag-color: #6e6e6e;
+  --md-tag-text: #fff;
   display: inline-block;
   vertical-align: middle;
   height: 20px;
@@ -7,7 +9,7 @@
   padding: 0 10px;
   border-radius: 15px;
   background-color: var(--md-tag-color);
-  color: #fff;
+  color: var(--md-tag-text);
   font-size: 14px;
   font-weight: 500;
   line-height: 20px;
@@ -22,22 +24,24 @@
   --md-tag-color: #6e6e6e;
 }
 .md-tag--orange {
-  --md-tag-color: #ff7f00;
+  --md-tag-color: #b84f00;
 }
 .md-tag--green {
-  --md-tag-color: #42b983;
+  --md-tag-color: #2a7d57;
 }
 .md-tag--blue {
-  --md-tag-color: #7aa0dd;
+  --md-tag-color: #3d6fb8;
 }
 .md-tag--purple {
-  --md-tag-color: #7a5add;
+  --md-tag-color: #6a4acb;
 }
 .md-tag--yellow {
   --md-tag-color: #e7c000;
+  --md-tag-text: #1f1f1f;
+  text-shadow: none;
 }
 .md-tag--red {
-  --md-tag-color: #da5961;
+  --md-tag-color: #c0353d;
 }
 
 .md-tag--uppercase {

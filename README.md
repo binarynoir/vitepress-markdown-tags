@@ -254,14 +254,18 @@ Both `markdownTags(md, options)` and `withMarkdownTags(config, options)` take:
 
 ## Styling
 
-`style.css` is plain CSS. Each variant sets one custom property, so overriding a
-color is a one-liner:
+`style.css` is plain CSS. Each variant sets its background as a custom property, so
+overriding a color is a one-liner:
 
 ```css
 .md-tag--green {
   --md-tag-color: #2e8555;
 }
 ```
+
+Text is white, set by `--md-tag-text`. Yellow sets it to a dark color, so if you make
+yellow darker, set `--md-tag-text: #fff` there too. The built-in colors all meet the
+WCAG AA contrast minimum (4.5:1).
 
 Classes: `.md-tag`, `.md-tag--<color>`, `.md-tag--arrow`, `.md-tag--uppercase`. A hex
 background is applied as `--md-tag-color` inline, so it works for arrow tags too.
