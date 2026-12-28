@@ -7,6 +7,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.12] - 2026-12-28
+
 ### Changed
 
 - Tag colors are darker, so white text is readable on them: orange, green, blue, purple and red now match Tags for Markdown in VS Code. If you override the yellow tag with a darker color, set `--md-tag-text: #fff` on it as well
